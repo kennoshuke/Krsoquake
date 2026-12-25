@@ -133,8 +133,8 @@ powershell -ExecutionPolicy Bypass -File .\build-app.ps1
 
 ## 特别鸣谢
 
-- 所有公开地震预警 / 气象数据源及其提供者
-- 开源社区与各位 EEW 爱好者
+- 狐狸吃鸭子力 manxu wolfx 提供API支持
+- 感谢零意见评价
 
 ## 免责声明
 
