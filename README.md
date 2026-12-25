@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Platform-Android_TV-3DDC84.svg" alt="Android TV" />
   <img src="https://img.shields.io/badge/Language-Java-orange.svg" alt="Java" />
   <img src="https://img.shields.io/badge/minSdk-26-blue.svg" alt="minSdk 26" />
-  <img src="https://img.shields.io/badge/Release-v1.0.0-informational.svg" alt="Release v1.0.0" />
+  <img src="https://img.shields.io/badge/Release-v1.1.0-informational.svg" alt="Release v1.1.0" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License" /></a>
 </p>
 

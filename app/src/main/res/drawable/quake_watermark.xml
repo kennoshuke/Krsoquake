@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="480dp"
+    android:height="480dp"
+    android:viewportWidth="480"
+    android:viewportHeight="480">
+    <!-- 房子轮廓（实心），中间挖出闪电形 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M240,40 L450,220 L450,440 L30,440 L30,220 Z M250,120 L300,120 L265,230 L310,230 L210,420 L240,280 L200,280 Z" />
+</vector>

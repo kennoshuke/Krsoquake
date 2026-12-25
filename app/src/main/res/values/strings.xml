@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">卡诺数科预警</string>
+    <string name="a11y_label">卡诺数科地震预警</string>
+    <string name="a11y_desc">在地震预警发生时，无论电视当前处于什么界面，都以全屏方式弹出预警画面，确保第一时间看到预警信息。</string>
+</resources>

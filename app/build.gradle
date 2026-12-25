@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.kano.tv.quake'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.kano.tv.quake"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.22'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.neovisionaries:nv-websocket-client:2.14'
+    implementation 'org.json:json:20240303'
+    // Leanback 控件（电视焦点导航 / 阴影）
+    implementation 'androidx.leanback:leanback:1.0.0'
+}
